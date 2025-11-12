@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>Agency - Start Bootstrap Theme</title>
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="./public/vendor/bootstrap/startbootstrap-agency-gh-pages/assets/favicon.ico" />
+    <!-- Font Awesome icons (free version)-->
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link href="./public/vendor/bootstrap/startbootstrap-agency-gh-pages/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+    <header class="masthead">
+            <div class="container"> 
+                <div class="masthead-heading text-uppercase">Encuesta del Parque Tecnológico</div>
+                <div class="masthead-subheading">"La tecnologia es importante, pero lo unico que realmente importa es que hacemos con ella"</div>
+            </div>
+    </header>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                <a class="navbar-brand" href="#page-top"><img src="./public/vendor/bootstrap/startbootstrap-agency-gh-pages/assets/img/logo1.webp" alt="NE LOGO" /> EMPRESA DE TECNOLOGIA</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#services">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Encuesta</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#portfolio">Resultados</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    <main>
+        <!--section class="page-section" id="contact"-->
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">FORMULARIO</h2>
+                </div>
+                <hr>
+                <form action="server.html" method="get">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th colspan="4">ENCUESTA </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="4">Datos Personales </td>
+                            </tr>
+                            <tr>
+                                <td> <label class="label" for="nombre"> Nombres: </label></td>
+                                <td colspan="3"> <input type="text" class="campos-text" id="nombre" title="INGRESE SUS NOMBRES COMPLETOS" placeholder=" Ejemplo: Juan Gutierrez" pattern="[a-zA-ZÁÉÍÓÚáéíóúÑñ/s]+" required></td>
+                            </tr>
+
+                            <tr>
+                                <td> <label class="label" for="correo"> Correo: </label></td>
+                                <td> <input type="email" class="campos-text" id="correo" placeholder="user@hotmail.com" title="INGRESE SU CORREO ELECTRONICO"></td>
+                                <td> <label class="label" for="edad"> Edad: </label></td>
+                                <td> <input type="number" class="campos-text" name="edad" id="edad" min="10" max="100" required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="4">Opinion General </td>
+                            </tr>
+                            <tr>
+                                <td><label class="label" for="satisfaccion">Nivel De Satisfaccion</label></td>
+                                <td> <input type="range" name="satisfaccion" id="satisfaccion" class="campos-range" min="0" max="100" title="NIVEL DE SATISFACCION "></td>
+                                <td> <label class="label" for="fecha">Fecha de Visita</label></td>
+                                <td> <input type="date" name="fecha" id="fecha" required title="REGISTRE FECHA DE VISITA"></td>
+                            </tr>
+                             <tr>
+                                <td><label class="label" for="hora">HORA DE LLEGADA</label></td>
+                                <td> <input type="time" name="hora" id="hora" class="campos-range" title="HORA DE LLEGADA"></td>
+                                <td> <label class="label" for="recomienda">¿Recomendarias el parque?</label></td>
+                                <td><input type="radio" name="recomienda" value="masculino" id="mas" required></td>
+                            </tr>
+                            <tr>
+                                <td colspan="4"> <label for="gusto">¿Qué te gustó más?</label> </td>
+                            </tr>
+                            <tr>
+                                <td><label><input type="checkbox" name="gusto" > Comida</label> </td>
+                                <td><label><input type="checkbox" name="gusto" > Tecnologia</label> </td>
+                                <td><label><input type="checkbox" name="gusto" > Naturaleza</label> </td>
+                                <td><label><input type="checkbox" name="gusto" > Actividades</label> </td>
+                            </tr>
+                            <tr>
+                                <td><label for="comentario" class="label">Sugerencias</label></td>
+                                <td colspan="3"><textarea name="comentario" id="comentario"  rows="5" pattern="[a-zA-Z\s]+" maxlength="200" placeholder="Escribe tu opinión..."></textarea></td>
+                            </tr>
+                            <tr>
+                                <td colspan="4">Seguridad </td>
+                            </tr>
+                            <tr>
+                                <td> <label class="label" for="codigo"> Codigo de verificacion: </label></td>
+                                <td colspan="3"> <input type="text" class="campos-text" id="nombre" title="INGRESE EL CODIGO DE VERIFICACION" placeholder="000000" pattern="[0-9]{6}"" value="123456" required></td>
+                            </tr>
+                            
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="2">                
+                                    <button type="submit" class="btn btn-secondary w-100 ">
+                                        Enviar
+                                    </button>
+                                </td>
+                                <td colspan="2">                
+                                    <button type="reset" class="btn btn-secondary w-100">
+                                        Limpiar todo
+                                    </button>
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </form>
+                <hr>
+            </div>
+        </section>
+    </main>
+    <footer class="footer py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 text-lg-start">Copyright &copy; Daniela Flores 2025</div>
+                    <div class="col-lg-4 my-3 my-lg-0">
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="link-dark text-decoration-none me-3" href="#!">Politicas De Privacidad</a>
+                        <a class="link-dark text-decoration-none" href="#!">Terminos de uso</a>
+                    </div>
+                </div>
+            </div>
+    </footer>
+</body>
+</html>
